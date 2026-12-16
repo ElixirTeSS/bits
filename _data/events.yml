@@ -4,6 +4,8 @@
   endDate: 2026-12-14
   endTime: 16:00 GMT
   description: |
+    (Update: see the meeting report on Zenodo [doi:10.5281/zenodo.25286302](https://doi.org/10.5281/zenodo.25286302))
+    
     The BITS (Bioconductor into TeSS and Beyond) project will automate the collection and publication of FAIR metadata about Bioconductor training resources in TeSS, reducing manual curation and improving the discoverability and reuse of training materials.
 
     The kick-off meeting will bring together members of the Bioconductor training community, TeSS developers and curators, project partners, and others interested in FAIR training metadata, training catalogues and interoperability.
